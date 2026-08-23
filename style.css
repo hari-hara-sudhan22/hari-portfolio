@@ -1,0 +1,482 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+body{
+    font-family: "roboto+mono", sans-serif;
+    color: white;
+    background:
+        radial-gradient(circle at 10% 10%, rgba(0, 40, 250, 0.35), transparent 30%),
+        radial-gradient(circle at 90% 40%, rgba(0, 100, 255, 0.25), transparent 30%),
+        linear-gradient(100deg, #02030a, #07102b, #02030a);
+}
+
+.header,
+.section,
+.nav a,
+.s-button span,
+.veiw-project li
+ {
+    background: rgba(255, 255, 255, 0.06);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+.header{
+    position: relative;
+    border-radius: 20px;
+    margin: 20px;
+    padding: 40px 60px;
+    overflow: hidden;
+  
+}
+.header::before {
+    content: "hello";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background: rgba(0, 40, 250, 0.25);
+    filter: blur(80px);
+    top: -100px;
+    left: -50px;
+    pointer-events: none;
+}
+
+.hero-sec p:first-child{
+    font-size: 22px;
+    letter-spacing: normal;
+}
+.hero-sec h1{
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 5px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    font-size: 55px;
+    color: rgba(0, 40, 250);
+    text-shadow:
+        0 0 10px rgba(0, 42, 250, 0.33),
+        0 0 30px rgba(0, 40, 250, 0.25);
+}
+.hero-sec p{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20px;
+    letter-spacing: 10.5px;
+}
+.tc{
+    color: rgb(0, 40, 250);
+}
+.nav{
+    display: flex;
+    gap: 50px   ;
+    position: absolute;
+    top: 95px;
+    right: 50px;
+}
+.nav li{
+    list-style: none;
+    
+}
+.nav a{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    text-align: right;
+    border-radius: 15px;
+    
+}
+.nav :hover{
+    transform: scale(1.05);
+    background: rgba(0, 60, 255, 0.2);
+    border-color: rgba(0, 100, 255, 0.7);
+    box-shadow: 0 8px 25px rgba(0, 40, 250, 0.35);
+}
+.main {
+    padding:30px;
+}
+.content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.text{
+    flex: 1;
+}
+.main h2{
+    margin-bottom: 30px;
+}
+.main img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow:0 0px 100px blue;
+    border:2.5px solid blue;
+}
+.main img:hover {
+    transform: scale(1.05);
+    box-shadow:
+        0 0 50px blue;
+}
+.section{
+    position: relative;
+    border-radius: 20px;
+    margin: 20px;
+    padding: 40px 60px;
+    overflow: hidden;
+}
+.section::before{
+    content: "hello";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background: rgba(0, 40, 250, 0.25);
+    filter: blur(80px);
+    top: -100px;
+    left: -50px;
+    pointer-events: none;
+}
+.section h2{
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.skill p{
+    padding: 10px 40px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+hr{
+    border: none;
+    background-color: #ffffffa2;
+    height: 1px;
+    margin: 20px 0;
+}
+.s-button{
+    display: flex;
+    gap: 15px;
+    padding: 40px 60px;
+}
+.s-button li{
+     margin-top: 3px;
+     margin-bottom: 3px;
+     list-style: none;
+}
+.s-button span {
+    padding: 10px;
+    text-align: right;
+    border-radius: 15px;
+    transition: 0.2s;
+}
+
+.s-button span:hover{
+    background: rgba(0, 60, 255, 0.2);
+    border-color: rgba(0, 100, 255, 0.7);
+    box-shadow: 0 8px 25px rgba(0, 40, 250, 0.35);
+}
+.my-project{
+    position: relative;
+    border-radius: 20px;
+    margin: 20px;
+    padding: 40px 60px;
+    overflow: hidden;
+}
+.my-project::before{
+    content: "hello";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background: rgba(0, 40, 250, 0.25);
+    filter: blur(80px);
+    top: -100px;
+    left: -50px;
+    pointer-events: none;
+}
+.my-project h2{
+    margin-bottom: 40px;
+}
+.veiw-project div{
+    display: flex;
+    padding: 10px;
+    transition: transform 0.3s ease;   
+    cursor: pointer; 
+}
+.veiw-project li{
+    border-radius: 15px;
+    padding: 20px;
+    list-style: none;
+    margin-top: 20px;
+}
+.veiw-project a{
+    text-decoration: none;
+    color: lightgoldenrodyellow;
+}
+.veiw-project p{
+    margin-top: 30px;
+}
+
+.veiw-project li:hover{
+    transform: translateY(-5px);
+}
+.contact {
+    padding: 40px 60px;
+    border-radius: 20px;
+}
+.contact h2{
+    margin-bottom: 40px;
+}
+.contact a{
+    padding: 20px;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.527);
+    font-size: 25px;
+}
+.contact a:hover {
+    color: #0a66c2;
+    transform: translateY(-4px);
+}
+/* =========================
+   RESPONSIVE - ALL WIDTHS
+========================= */
+
+/* Large screens */
+@media (min-width: 1200px) {
+    .header,
+    .section,
+    .my-project,
+    .contact {
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+}
+
+
+/* Laptop / medium screens */
+@media (max-width: 1100px) {
+
+    .header {
+        padding: 35px 40px;
+    }
+
+    .nav {
+        gap: 25px;
+        right: 30px;
+    }
+
+    .main {
+        padding: 25px;
+    }
+
+    .section,
+    .my-project {
+        padding: 35px 40px;
+    }
+}
+
+
+/* Tablet */
+@media (max-width: 800px) {
+
+    .header {
+        margin: 15px;
+        padding: 30px;
+    }
+
+    .hero-sec h1 {
+        font-size: 48px;
+    }
+
+    .hero-sec p {
+        font-size: 18px;
+        letter-spacing: 6px;
+    }
+
+    .nav {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 25px;
+        transform: none;
+    }
+
+    .nav a {
+        padding: 8px 12px;
+    }
+
+    .main {
+        padding: 20px;
+    }
+
+    .content {
+        gap: 30px;
+    }
+
+    .main img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .section,
+    .my-project {
+        margin: 15px;
+        padding: 30px;
+    }
+
+    .s-button {
+        padding: 30px 0;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .contact {
+        padding: 30px;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .header {
+        margin: 10px;
+        padding: 25px 20px;
+        border-radius: 15px;
+    }
+
+    .hero-sec h1 {
+        font-size: 40px;
+        letter-spacing: 3px;
+    }
+
+    .hero-sec p:first-child {
+        font-size: 18px;
+    }
+
+    .hero-sec p {
+        font-size: 16px;
+        letter-spacing: 4px;
+    }
+
+    .nav {
+        gap: 8px;
+    }
+
+    .nav a {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+
+    .main {
+        padding: 15px;
+    }
+
+    .content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .main img {
+        width: 120px;
+        height: 120px;
+        align-self: center;
+    }
+
+    .section,
+    .my-project {
+        margin: 10px;
+        padding: 25px 20px;
+        border-radius: 15px;
+    }
+
+    .section h2,
+    .my-project h2 {
+        font-size: 25px;
+    }
+
+    .skill p {
+        padding: 10px 5px;
+        font-size: 17px;
+    }
+
+    .s-button {
+        padding: 25px 0;
+        gap: 8px;
+    }
+
+    .s-button span {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .veiw-project li {
+        padding: 15px;
+    }
+
+    .veiw-project div {
+        padding: 5px;
+    }
+
+    .contact {
+        padding: 30px 20px;
+    }
+
+    .contact a {
+        padding: 10px;
+        font-size: 22px;
+    }
+}
+
+
+/* Small phones */
+@media (max-width: 400px) {
+
+    .hero-sec h1 {
+        font-size: 34px;
+    }
+
+    .hero-sec p {
+        font-size: 14px;
+        letter-spacing: 3px;
+    }
+
+    .nav {
+        gap: 5px;
+    }
+
+    .nav a {
+        font-size: 12px;
+        padding: 7px 8px;
+    }
+
+    .main {
+        padding: 10px;
+    }
+
+    .section,
+    .my-project {
+        margin: 8px;
+        padding: 20px 15px;
+    }
+
+    .s-button span {
+        font-size: 13px;
+        padding: 7px 10px;
+    }
+
+    .contact a {
+        font-size: 20px;
+        padding: 7px;
+    }
+}
